@@ -1,7 +1,6 @@
 # Mapeamento Completo da Solução de Ciência de Dados e Machine Learning
-## Projeto Integrador IV - UNIVESP (Polo Araraquara/SP)
 
-Este documento consolida o mapeamento arquitetural, estrutural, técnico e analítico de toda a solução desenvolvida para a **precificação preditiva** e **segmentação espacial em submercados** do setor imobiliário residencial urbano de Araraquara/SP. A arquitetura foi projetada sob rigorosas práticas de Engenharia de Software (*Clean Code*, princípio *DRY*, modularização e tipagem) e Governança de Dados (arquitetura *Medallion*), operando **100% em Python puro**, integrando aprendizado supervisionado (**LightGBM Regressor**), aprendizado não supervisionado (**K-Means Clustering**), interface de linha de comando (**CLI**) e aplicação web interativa (**Streamlit**).
+Este documento consolida o mapeamento arquitetural, estrutural, técnico e analítico de toda a solução desenvolvida para a **precificação preditiva** e **segmentação espacial em submercados** do setor imobiliário residencial urbano de Araraquara/SP. A arquitetura foi projetada sob rigorosas práticas de Engenharia de Software (*Clean Code*, princípio *DRY*, modularização e tipagem) e Governança de Dados (arquitetura *Medallion*), integrando aprendizado supervisionado (**LightGBM Regressor**), aprendizado não supervisionado (**K-Means Clustering**), interface de linha de comando (**CLI**) e aplicação web interativa (**Streamlit**).
 
 ---
 
