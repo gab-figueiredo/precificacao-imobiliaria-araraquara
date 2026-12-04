@@ -6,7 +6,7 @@ Este projeto desenvolve uma solução completa, modular e orientada a boas prát
 
 ## Arquitetura da Solução
 
-O projeto adota uma arquitetura em camadas orientada ao padrão **Medallion**:
+O projeto adota uma arquitetura em camadas orientada ao padrão **Medallion**, a linguagem utilizada foi Python:
 
 ```text
 pi_iv/
