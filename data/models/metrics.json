@@ -1,0 +1,47 @@
+{
+    "best_model_name": "LightGBM",
+    "models_comparison": {
+        "Ridge Regression (Baseline)": {
+            "cv_r2_mean": 0.025490239985161978,
+            "cv_r2_std": 0.8825433310179425,
+            "test_r2": 0.6162084435246822,
+            "test_mae": 207841.70413475187,
+            "test_mape": 29.015294980738986,
+            "test_rmse": 436848.53808022727
+        },
+        "Random Forest": {
+            "cv_r2_mean": 0.7217799034395187,
+            "cv_r2_std": 0.07630857364564289,
+            "test_r2": 0.7483706562556445,
+            "test_mae": 174500.7075861445,
+            "test_mape": 24.477461187224808,
+            "test_rmse": 353723.42475285474
+        },
+        "LightGBM": {
+            "cv_r2_mean": 0.7331739423543027,
+            "cv_r2_std": 0.06690293182992704,
+            "test_r2": 0.7623356583643242,
+            "test_mae": 171445.36401176424,
+            "test_mape": 24.186164338329476,
+            "test_rmse": 343767.7977631089
+        },
+        "XGBoost": {
+            "cv_r2_mean": 0.7398178552035364,
+            "cv_r2_std": 0.06756650576495726,
+            "test_r2": 0.7497307388690793,
+            "test_mae": 171954.88253223093,
+            "test_mape": 24.267684412248204,
+            "test_rmse": 352766.17365265085
+        }
+    },
+    "detailed_test_metrics": {
+        "r2_score": 0.7623,
+        "rmse": 343767.8,
+        "mae": 171445.36,
+        "mape_pct": 24.19,
+        "median_absolute_error": 79744.92,
+        "acuracia_faixa_10pct": 30.27,
+        "acuracia_faixa_20pct": 55.16,
+        "total_amostras_teste": 892
+    }
+}
