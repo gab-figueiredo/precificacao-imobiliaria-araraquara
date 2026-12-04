@@ -1,5 +1,4 @@
-# Projeto Integrador IV - UNIVESP
-## Solução de Ciência de Dados e Machine Learning para Precificação Preditiva Imobiliária em Araraquara/SP
+# Solução de Ciência de Dados e Machine Learning para Precificação Preditiva Imobiliária em Araraquara/SP
 
 Este projeto desenvolve uma solução completa, modular e orientada a boas práticas de Engenharia de Software e Governança de Dados para a coleta, tratamento cadastral/geoespacial e precificação preditiva do mercado imobiliário residencial urbano do município de Araraquara/SP.
 
@@ -7,7 +6,7 @@ Este projeto desenvolve uma solução completa, modular e orientada a boas prát
 
 ## Arquitetura da Solução
 
-O projeto adota uma arquitetura em camadas orientada ao padrão **Medallion**, estruturada 100% em Python puro (eliminando scripts legados e dependência operacional de Jupyter Notebooks):
+O projeto adota uma arquitetura em camadas orientada ao padrão **Medallion**:
 
 ```text
 pi_iv/
